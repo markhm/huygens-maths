@@ -18,6 +18,10 @@ Seven exercises about color, and the first types that only maths needs.
 - The first types in `lib`, for color: `Rgb`, `LinearRgb`, `Hsl`, `Cmyk`, `YCbCr`, `Oklab`, `Lab`, `Luminance`, `ContrastRatio`, `DeltaE` and `Kelvin`. Each way to write a color has its own type, so you can't mix them up.
 - `SimplePicture` shows colors, words and pictures made of pixels in a window.
 
+### Uses
+
+- You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
+
 ## 0.1.0 (23 December 2026)
 
 The first version: 14 exercises.
